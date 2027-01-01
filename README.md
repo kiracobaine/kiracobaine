@@ -1,32 +1,9 @@
-# Hi, I'm kiracobaine
+# 你好，我是 kiracobaine
 
-Independent developer building practical tools — lean production tooling,
-desktop apps, game development, and security research.
+我开发办公自动化工具和 AI 技能，分享如何把实际工作流程做成可复用、可验证的工具。
 
-## Focus
+## 公开作品
 
-- Lean production tools (time observation, work study, Excel reporting)
-- Desktop applications (Tauri / WebView2)
-- Game development
-- Security research and tooling
+**[Agent Skills](https://github.com/kiracobaine/agent-skills)** · 我维护的 AI 技能合集。
 
-## Selected Projects
-
-- **[agent-skills](https://github.com/kiracobaine/agent-skills)** — AI agent skills for practical workflows, starting with a [DingTalk AITable to Feishu Base migration skill](https://github.com/kiracobaine/agent-skills/tree/main/skills/dingtalk-aitable-to-feishu-base).
-- **lean-observer** — Production time observation tool: record and mark
-  action segments on mobile, analyze on Windows desktop, export a
-  standard time observation sheet (Excel). *(in development)*
-
-## Tech
-
-JavaScript · Rust · Tauri · Python · HTML/CSS
-
-## Conventions
-
-- One project per repository, `lean-` prefix for lean-production tools
-- Topics for classification, semantic versioning for releases
-- Private by default; public after review
-
----
-
-Copyright © 2026 kiracobaine. All rights reserved.
+- [钉钉多维表转飞书多维表](https://github.com/kiracobaine/agent-skills/tree/main/skills/dingtalk-aitable-to-feishu-base) · 分阶段迁移表结构、记录和附件，并核对迁移结果。
